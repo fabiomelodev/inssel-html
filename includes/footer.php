@@ -42,7 +42,15 @@
                     <li><a href="tel:+551199999998" class="hover:text-white">(11) 99999-9998</a></li>
                 </ul>
             </div>
+
+            <div class="col-span-full">
+                <a class="flex lg:justify-end text-sm" href="https://singletemas.com.br" target="_blank"
+                    rel="noreferrer noopener">
+                    Desenvolvido por Single Temas
+                </a>
+            </div>
         </div>
+
         <div class="flex flex-wrap items-center justify-between gap-2.5 py-5 text-[0.82rem]">
             <span>Copyright © Inssel — Todos os direitos reservados. 2014 | <?php echo date('Y'); ?></span>
             <a href="#" class="hover:text-white">Política de Privacidade</a>
